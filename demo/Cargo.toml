@@ -1,0 +1,18 @@
+[package]
+name = "aide-demo"
+description = "Shows what aIDE can do"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+js-sys = "0.3"
+aide-ui.workspace = true
+leptos = { version = "0.8", features = ["csr"] }
+log.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

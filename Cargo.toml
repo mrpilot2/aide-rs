@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = ["crates/aide-core", "crates/aide-ui", "crates/tauri-plugin-aide", "demo", "demo/src-tauri"]
+# The wasm crates are built by Trunk; everything else is a native build.
+default-members = ["crates/aide-core", "crates/tauri-plugin-aide"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+repository = "https://github.com/mrpilot2/aide"
+
+[workspace.dependencies]
+aide-core = { path = "crates/aide-core" }
+aide-ui = { path = "crates/aide-ui" }
+tauri-plugin-aide = { path = "crates/tauri-plugin-aide" }
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+log = { version = "0.4", features = ["kv", "std"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+url = "2"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

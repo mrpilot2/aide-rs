@@ -1,0 +1,232 @@
+{
+  "AboutAideDialog": {
+    "About aIDE": "aIDE के बारे में",
+    "Copy": "कॉपी करें",
+    "built on": "निर्मित तिथि",
+    "What's new": "नया क्या है"
+  },
+  "AddShortcutDialog": {
+    "Add Keyboard Shortcut": "कीबोर्ड शॉर्टकट जोड़ें",
+    "Already assigned to:": "पहले से इसे सौंपा गया:"
+  },
+  "AideTableView": {
+    "There are no elements in this view": "इस दृश्य में कोई तत्व नहीं है",
+    " due to active filter": " सक्रिय फ़िल्टर के कारण"
+  },
+  "AideTreeView": {
+    "There are no elements in this view": "इस दृश्य में कोई तत्व नहीं है"
+  },
+  "Banner": {
+    "Close": "बंद करें"
+  },
+  "GotItTooltip": {
+    "Got it": "समझ गया"
+  },
+  "NotificationBalloon": {
+    "Close": "बंद करें",
+    "More ▾": "अधिक ▾"
+  },
+  "NotificationView": {
+    "No notifications yet": "अभी तक कोई सूचना नहीं",
+    "Notification Settings…": "सूचना सेटिंग्स…",
+    "Timeline": "समयरेखा",
+    "Clear all": "सभी साफ़ करें"
+  },
+  "QApplication": {
+    "Keymap": "कीमैप",
+    "&File": "&फ़ाइल",
+    "&Help": "&सहायता",
+    "&View": "&दृश्य",
+    "&Window": "&विंडो"
+  },
+  "SearchFilterWidget": {
+    "Form": "फ़ॉर्म",
+    "Search ...": "खोजें ...",
+    "Regular E&xpression": "रेगुलर ए&क्सप्रेशन",
+    "Close": "बंद करें",
+    "Esc": "Esc",
+    "Match &Case": "केस मिला&एं",
+    "Found %1 matches out of %2 elements": "%2 में से %1 मिलान मिले"
+  },
+  "SearchLineEdit": {
+    "Show recent searches": "हाल की खोजें दिखाएं"
+  },
+  "SettingsDialog": {
+    "Settings": "सेटिंग्स",
+    "Search settings…": "सेटिंग्स खोजें…",
+    "Reset": "रीसेट करें"
+  },
+  "ThirdPartyLicensesDialog": {
+    "Third-party licenses": "तृतीय-पक्ष लाइसेंस"
+  },
+  "KeyMapTreeModel": {
+    "Action": "क्रिया",
+    "Shortcuts": "शॉर्टकट",
+    "Main Menu": "मुख्य मेनू"
+  },
+  "KeymapContextMenuProvider": {
+    "Add keyboard shortcut": "कीबोर्ड शॉर्टकट जोड़ें",
+    "Remove %1": "%1 हटाएं",
+    "Reset to default": "डिफ़ॉल्ट पर रीसेट करें"
+  },
+  "NotificationGroupTableModel": {
+    "On": "चालू",
+    "Group": "समूह",
+    "Popup type": "पॉपअप प्रकार",
+    "Log": "लॉग",
+    "None": "कोई नहीं",
+    "Balloon": "बैलून",
+    "Sticky balloon": "स्थायी बैलून"
+  },
+  "SettingsPageGroupTreeModel": {
+    "Group": "समूह"
+  },
+  "ToolWindowCommands": {
+    "Hide Active Tool Window": "सक्रिय टूल विंडो छिपाएँ",
+    "Hide Side Tool Windows": "किनारे की टूल विंडो छिपाएँ",
+    "Hide Bottom Tool Windows": "नीचे की टूल विंडो छिपाएँ",
+    "Hide All Windows": "सभी विंडो छिपाएँ",
+    "Jump to Last Tool Window": "पिछली टूल विंडो पर जाएँ",
+    "View Mode": "व्यू मोड",
+    "Move To": "यहाँ ले जाएँ",
+    "Maximize Tool Window": "टूल विंडो को अधिकतम करें",
+    "Resize": "आकार बदलें"
+  },
+  "ToolWindowLabels": {
+    "Dock Pinned": "डॉक पिन किया हुआ",
+    "Dock Unpinned": "डॉक अनपिन किया हुआ",
+    "Float": "फ़्लोट",
+    "Window": "विंडो",
+    "Left Top": "बाएँ ऊपर",
+    "Left Bottom": "बाएँ नीचे",
+    "Right Top": "दाएँ ऊपर",
+    "Right Bottom": "दाएँ नीचे",
+    "Bottom Left": "नीचे बाएँ",
+    "Bottom Right": "नीचे दाएँ",
+    "Stretch to Left": "बाईं ओर फैलाएँ",
+    "Stretch to Right": "दाईं ओर फैलाएँ",
+    "Stretch to Top": "ऊपर की ओर फैलाएँ",
+    "Stretch to Bottom": "नीचे की ओर फैलाएँ"
+  },
+  "ToolWindowLayoutCommands": {
+    "Default": "डिफ़ॉल्ट",
+    "Custom": "कस्टम",
+    "Save Current Layout as New…": "वर्तमान लेआउट को नए के रूप में सहेजें…",
+    "Save Current Layout as New": "वर्तमान लेआउट को नए के रूप में सहेजें",
+    "Rename Layout": "लेआउट का नाम बदलें",
+    "Enter a name for the layout.": "लेआउट के लिए एक नाम दर्ज करें।",
+    "A layout with this name already exists.": "इस नाम का लेआउट पहले से मौजूद है।",
+    "No saved layouts": "कोई सहेजा गया लेआउट नहीं",
+    "Rename": "नाम बदलें",
+    "Delete": "हटाएँ"
+  },
+  "AppearancePage": {
+    "Theme:": "थीम:",
+    "Font:": "फ़ॉन्ट:",
+    "Size:": "आकार:",
+    "Appearance & Behavior": "रूप और व्यवहार",
+    "Appearance": "रूप",
+    "Tool Windows": "टूल विंडो",
+    "Show tool window bars": "टूल विंडो बार दिखाएँ",
+    "Show tool window names": "टूल विंडो के नाम दिखाएँ",
+    "Side-by-side layout on the left": "बाईं ओर साथ-साथ लेआउट",
+    "Side-by-side layout on the right": "दाईं ओर साथ-साथ लेआउट",
+    "Widescreen tool window layout": "वाइडस्क्रीन टूल विंडो लेआउट",
+    "Remember size for each tool window": "हर टूल विंडो का आकार याद रखें",
+    "System": "सिस्टम"
+  },
+  "DockingToolWindowView": {
+    "Hide": "छिपाएँ",
+    "Hide (%1)": "छिपाएँ (%1)"
+  },
+  "LogRecordModel": {
+    "Time": "समय",
+    "Level": "स्तर",
+    "Logger": "लॉगर",
+    "Message": "संदेश",
+    "Trace": "ट्रेस",
+    "Debug": "डीबग",
+    "Info": "जानकारी",
+    "Warning": "चेतावनी",
+    "Error": "त्रुटि",
+    "Critical": "गंभीर"
+  },
+  "LogToolWindow": {
+    "Log": "लॉग"
+  },
+  "LogView": {
+    "&Level:": "&स्तर:",
+    "&Auto-scroll": "&स्वतः स्क्रॉल",
+    "Scroll to each new record as it arrives": "हर नए रिकॉर्ड के आने पर उस तक स्क्रॉल करें"
+  },
+  "MainWindow": {
+    "Layouts": "लेआउट",
+    "Settings": "सेटिंग्स",
+    "Edit application settings": "एप्लिकेशन सेटिंग्स संपादित करें",
+    "Quit": "बाहर निकलें",
+    "Quits the application": "एप्लिकेशन बंद करता है",
+    "About": "परिचय",
+    "Full Screen": "पूर्ण स्क्रीन",
+    "Toggle full screen mode": "पूर्ण स्क्रीन मोड टॉगल करें",
+    "Help Contents": "सहायता सामग्री",
+    "Open the help contents in the browser": "ब्राउज़र में सहायता सामग्री खोलें",
+    "Context Help": "संदर्भ सहायता",
+    "Don't ask again": "दोबारा न पूछें",
+    "Confirm exit": "बाहर निकलने की पुष्टि करें",
+    "Are you sure you want to exit?": "क्या आप वाकई बाहर निकलना चाहते हैं?",
+    "Show Log in %1": "%1 में लॉग दिखाएं",
+    "Open help for the focused widget in the browser": "फ़ोकस किए गए विजेट की सहायता ब्राउज़र में खोलें",
+    "Report Bug in aIDE": "aIDE में बग की रिपोर्ट करें",
+    "Active Tool Window": "सक्रिय टूल विंडो",
+    "Tool Windows": "टूल विंडो",
+    "About Tauri": "Tauri के बारे में"
+  },
+  "NotificationsSettingsPage": {
+    "Do Not Disturb": "परेशान न करें",
+    "Bottom right": "नीचे दाएं",
+    "Bottom left": "नीचे बाएं",
+    "Top right": "ऊपर दाएं",
+    "Top left": "ऊपर बाएं",
+    "Balloon placement:": "बैलून स्थिति:",
+    "Notifications": "सूचनाएं",
+    "Appearance & Behavior": "रूप और व्यवहार"
+  },
+  "NotificationsToolWindow": {
+    "Notifications": "सूचनाएं"
+  },
+  "ToolWindowBarButtons": {
+    "More Tool Windows": "और टूल विंडो",
+    "No hidden tool windows": "कोई छिपी हुई टूल विंडो नहीं"
+  },
+  "ToolWindowLayoutNameDialog": {
+    "Layout name:": "लेआउट का नाम:"
+  },
+  "ToolWindowOptionsMenu": {
+    "Options": "विकल्प",
+    "View Mode": "व्यू मोड",
+    "Move To": "यहाँ ले जाएँ",
+    "Resize": "आकार बदलें",
+    "Remove from Sidebar": "साइडबार से हटाएँ",
+    "Help": "सहायता"
+  },
+  "NotificationLogItemDelegate": {
+    "More ▾": "अधिक ▾",
+    "Settings": "सेटिंग्स",
+    "Turn off popups for this group": "इस समूह के लिए पॉपअप बंद करें"
+  },
+  "NotificationTimestampFormatter": {
+    "Yesterday %1": "कल %1"
+  },
+  "QPlatformTheme": {
+    "OK": "ठीक है",
+    "Cancel": "रद्द करें",
+    "Yes": "हाँ",
+    "No": "नहीं",
+    "Apply": "लागू करें",
+    "Help": "सहायता",
+    "Close": "बंद करें"
+  },
+  "QKeySequenceEdit": {
+    "Press shortcut": "शॉर्टकट दबाएँ"
+  }
+}

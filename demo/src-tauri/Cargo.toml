@@ -1,0 +1,22 @@
+[package]
+name = "aide-demo-app"
+description = "The native part of the aIDE demo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+# Set by the Tauri CLI for production builds.
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-aide.workspace = true
+
+[build-dependencies]
+tauri-build = "2"
+
+[lints]
+workspace = true

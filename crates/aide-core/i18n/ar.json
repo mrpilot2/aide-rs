@@ -1,0 +1,232 @@
+{
+  "AboutAideDialog": {
+    "About aIDE": "حول aIDE",
+    "Copy": "نسخ",
+    "built on": "تم البناء في",
+    "What's new": "ما الجديد"
+  },
+  "AddShortcutDialog": {
+    "Add Keyboard Shortcut": "إضافة اختصار لوحة المفاتيح",
+    "Already assigned to:": "مُخصص بالفعل لـ:"
+  },
+  "AideTableView": {
+    "There are no elements in this view": "لا توجد عناصر في هذا العرض",
+    " due to active filter": " بسبب وجود عامل تصفية نشط"
+  },
+  "AideTreeView": {
+    "There are no elements in this view": "لا توجد عناصر في هذا العرض"
+  },
+  "Banner": {
+    "Close": "إغلاق"
+  },
+  "GotItTooltip": {
+    "Got it": "فهمت"
+  },
+  "NotificationBalloon": {
+    "Close": "إغلاق",
+    "More ▾": "المزيد ▾"
+  },
+  "NotificationView": {
+    "No notifications yet": "لا توجد إشعارات بعد",
+    "Notification Settings…": "إعدادات الإشعارات…",
+    "Timeline": "الجدول الزمني",
+    "Clear all": "مسح الكل"
+  },
+  "QApplication": {
+    "Keymap": "اختصارات لوحة المفاتيح",
+    "&File": "&ملف",
+    "&Help": "&مساعدة",
+    "&View": "&عرض",
+    "&Window": "&نافذة"
+  },
+  "SearchFilterWidget": {
+    "Form": "نموذج",
+    "Search ...": "بحث ...",
+    "Regular E&xpression": "تعبير &نمطي",
+    "Close": "إغلاق",
+    "Esc": "Esc",
+    "Match &Case": "مطابقة حالة الأ&حرف",
+    "Found %1 matches out of %2 elements": "تم العثور على %1 من أصل %2 عنصر"
+  },
+  "SearchLineEdit": {
+    "Show recent searches": "إظهار عمليات البحث الأخيرة"
+  },
+  "SettingsDialog": {
+    "Settings": "الإعدادات",
+    "Search settings…": "البحث في الإعدادات…",
+    "Reset": "إعادة تعيين"
+  },
+  "ThirdPartyLicensesDialog": {
+    "Third-party licenses": "تراخيص الجهات الخارجية"
+  },
+  "KeyMapTreeModel": {
+    "Action": "إجراء",
+    "Shortcuts": "الاختصارات",
+    "Main Menu": "القائمة الرئيسية"
+  },
+  "KeymapContextMenuProvider": {
+    "Add keyboard shortcut": "إضافة اختصار لوحة مفاتيح",
+    "Remove %1": "إزالة %1",
+    "Reset to default": "إعادة التعيين إلى الافتراضي"
+  },
+  "NotificationGroupTableModel": {
+    "On": "تشغيل",
+    "Group": "مجموعة",
+    "Popup type": "نوع النافذة المنبثقة",
+    "Log": "السجل",
+    "None": "بلا",
+    "Balloon": "بالونة",
+    "Sticky balloon": "بالونة ثابتة"
+  },
+  "SettingsPageGroupTreeModel": {
+    "Group": "مجموعة"
+  },
+  "ToolWindowCommands": {
+    "Hide Active Tool Window": "إخفاء نافذة الأدوات النشطة",
+    "Hide Side Tool Windows": "إخفاء نوافذ الأدوات الجانبية",
+    "Hide Bottom Tool Windows": "إخفاء نوافذ الأدوات السفلية",
+    "Hide All Windows": "إخفاء كل النوافذ",
+    "Jump to Last Tool Window": "الانتقال إلى آخر نافذة أدوات",
+    "View Mode": "وضع العرض",
+    "Move To": "نقل إلى",
+    "Maximize Tool Window": "تكبير نافذة الأدوات",
+    "Resize": "تغيير الحجم"
+  },
+  "ToolWindowLabels": {
+    "Dock Pinned": "مثبتة في الرصيف",
+    "Dock Unpinned": "غير مثبتة في الرصيف",
+    "Float": "عائمة",
+    "Window": "نافذة",
+    "Left Top": "اليسار أعلى",
+    "Left Bottom": "اليسار أسفل",
+    "Right Top": "اليمين أعلى",
+    "Right Bottom": "اليمين أسفل",
+    "Bottom Left": "الأسفل يسار",
+    "Bottom Right": "الأسفل يمين",
+    "Stretch to Left": "تمديد إلى اليسار",
+    "Stretch to Right": "تمديد إلى اليمين",
+    "Stretch to Top": "تمديد إلى الأعلى",
+    "Stretch to Bottom": "تمديد إلى الأسفل"
+  },
+  "ToolWindowLayoutCommands": {
+    "Default": "افتراضي",
+    "Custom": "مخصص",
+    "Save Current Layout as New…": "حفظ التخطيط الحالي كتخطيط جديد…",
+    "Save Current Layout as New": "حفظ التخطيط الحالي كتخطيط جديد",
+    "Rename Layout": "إعادة تسمية التخطيط",
+    "Enter a name for the layout.": "أدخل اسمًا للتخطيط.",
+    "A layout with this name already exists.": "يوجد تخطيط بهذا الاسم بالفعل.",
+    "No saved layouts": "لا توجد تخطيطات محفوظة",
+    "Rename": "إعادة تسمية",
+    "Delete": "حذف"
+  },
+  "AppearancePage": {
+    "Theme:": "السمة:",
+    "Font:": "الخط:",
+    "Size:": "الحجم:",
+    "Appearance & Behavior": "المظهر والسلوك",
+    "Appearance": "المظهر",
+    "Tool Windows": "نوافذ الأدوات",
+    "Show tool window bars": "إظهار أشرطة نوافذ الأدوات",
+    "Show tool window names": "إظهار أسماء نوافذ الأدوات",
+    "Side-by-side layout on the left": "تخطيط جنبًا إلى جنب على اليسار",
+    "Side-by-side layout on the right": "تخطيط جنبًا إلى جنب على اليمين",
+    "Widescreen tool window layout": "تخطيط نوافذ الأدوات للشاشة العريضة",
+    "Remember size for each tool window": "تذكر حجم كل نافذة أدوات",
+    "System": "النظام"
+  },
+  "DockingToolWindowView": {
+    "Hide": "إخفاء",
+    "Hide (%1)": "إخفاء (%1)"
+  },
+  "LogRecordModel": {
+    "Time": "الوقت",
+    "Level": "المستوى",
+    "Logger": "المسجِّل",
+    "Message": "الرسالة",
+    "Trace": "تتبع",
+    "Debug": "تصحيح",
+    "Info": "معلومات",
+    "Warning": "تحذير",
+    "Error": "خطأ",
+    "Critical": "حرج"
+  },
+  "LogToolWindow": {
+    "Log": "السجل"
+  },
+  "LogView": {
+    "&Level:": "&المستوى:",
+    "&Auto-scroll": "تمرير &تلقائي",
+    "Scroll to each new record as it arrives": "التمرير إلى كل سجل جديد عند وصوله"
+  },
+  "MainWindow": {
+    "Layouts": "التخطيطات",
+    "Settings": "الإعدادات",
+    "Edit application settings": "تحرير إعدادات التطبيق",
+    "Quit": "إنهاء",
+    "Quits the application": "يُنهي التطبيق",
+    "About": "حول",
+    "Full Screen": "ملء الشاشة",
+    "Toggle full screen mode": "تبديل وضع ملء الشاشة",
+    "Help Contents": "محتويات التعليمات",
+    "Open the help contents in the browser": "فتح محتويات التعليمات في المتصفح",
+    "Context Help": "تعليمات سياقية",
+    "Don't ask again": "عدم السؤال مرة أخرى",
+    "Confirm exit": "تأكيد الخروج",
+    "Are you sure you want to exit?": "هل أنت متأكد أنك تريد الخروج؟",
+    "Show Log in %1": "إظهار السجل في %1",
+    "Open help for the focused widget in the browser": "فتح تعليمات العنصر المحدد في المتصفح",
+    "Report Bug in aIDE": "الإبلاغ عن خلل في aIDE",
+    "Active Tool Window": "نافذة الأدوات النشطة",
+    "Tool Windows": "نوافذ الأدوات",
+    "About Tauri": "حول Tauri"
+  },
+  "NotificationsSettingsPage": {
+    "Do Not Disturb": "عدم الإزعاج",
+    "Bottom right": "أسفل اليمين",
+    "Bottom left": "أسفل اليسار",
+    "Top right": "أعلى اليمين",
+    "Top left": "أعلى اليسار",
+    "Balloon placement:": "موضع البالونة:",
+    "Notifications": "الإشعارات",
+    "Appearance & Behavior": "المظهر والسلوك"
+  },
+  "NotificationsToolWindow": {
+    "Notifications": "الإشعارات"
+  },
+  "ToolWindowBarButtons": {
+    "More Tool Windows": "المزيد من نوافذ الأدوات",
+    "No hidden tool windows": "لا توجد نوافذ أدوات مخفية"
+  },
+  "ToolWindowLayoutNameDialog": {
+    "Layout name:": "اسم التخطيط:"
+  },
+  "ToolWindowOptionsMenu": {
+    "Options": "خيارات",
+    "View Mode": "وضع العرض",
+    "Move To": "نقل إلى",
+    "Resize": "تغيير الحجم",
+    "Remove from Sidebar": "إزالة من الشريط الجانبي",
+    "Help": "مساعدة"
+  },
+  "NotificationLogItemDelegate": {
+    "More ▾": "المزيد ▾",
+    "Settings": "الإعدادات",
+    "Turn off popups for this group": "إيقاف النوافذ المنبثقة لهذه المجموعة"
+  },
+  "NotificationTimestampFormatter": {
+    "Yesterday %1": "أمس %1"
+  },
+  "QPlatformTheme": {
+    "OK": "موافق",
+    "Cancel": "إلغاء",
+    "Yes": "نعم",
+    "No": "لا",
+    "Apply": "تطبيق",
+    "Help": "مساعدة",
+    "Close": "إغلاق"
+  },
+  "QKeySequenceEdit": {
+    "Press shortcut": "اضغط الاختصار"
+  }
+}

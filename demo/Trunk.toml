@@ -1,0 +1,7 @@
+[build]
+target = "index.html"
+dist = "dist"
+
+[watch]
+watch = ["src", "index.html", "../crates"]
+ignore = ["dist", "src-tauri"]

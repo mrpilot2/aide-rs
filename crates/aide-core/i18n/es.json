@@ -1,0 +1,232 @@
+{
+  "AboutAideDialog": {
+    "About aIDE": "Acerca de aIDE",
+    "Copy": "Copiar",
+    "built on": "compilado el",
+    "What's new": "Novedades"
+  },
+  "AddShortcutDialog": {
+    "Add Keyboard Shortcut": "Agregar atajo de teclado",
+    "Already assigned to:": "Ya asignado a:"
+  },
+  "AideTableView": {
+    "There are no elements in this view": "No hay elementos en esta vista",
+    " due to active filter": " debido a un filtro activo"
+  },
+  "AideTreeView": {
+    "There are no elements in this view": "No hay elementos en esta vista"
+  },
+  "Banner": {
+    "Close": "Cerrar"
+  },
+  "GotItTooltip": {
+    "Got it": "Entendido"
+  },
+  "NotificationBalloon": {
+    "Close": "Cerrar",
+    "More ▾": "Más ▾"
+  },
+  "NotificationView": {
+    "No notifications yet": "Aún no hay notificaciones",
+    "Notification Settings…": "Configuración de notificaciones…",
+    "Timeline": "Cronología",
+    "Clear all": "Borrar todo"
+  },
+  "QApplication": {
+    "Keymap": "Atajos de teclado",
+    "&File": "&Archivo",
+    "&Help": "A&yuda",
+    "&View": "&Vista",
+    "&Window": "Ve&ntana"
+  },
+  "SearchFilterWidget": {
+    "Form": "Formulario",
+    "Search ...": "Buscar ...",
+    "Regular E&xpression": "Expresión &regular",
+    "Close": "Cerrar",
+    "Esc": "Esc",
+    "Match &Case": "&Coincidir mayúsculas",
+    "Found %1 matches out of %2 elements": "%1 coincidencias de %2 elementos"
+  },
+  "SearchLineEdit": {
+    "Show recent searches": "Mostrar búsquedas recientes"
+  },
+  "SettingsDialog": {
+    "Settings": "Configuración",
+    "Search settings…": "Buscar en configuración…",
+    "Reset": "Restablecer"
+  },
+  "ThirdPartyLicensesDialog": {
+    "Third-party licenses": "Licencias de terceros"
+  },
+  "KeyMapTreeModel": {
+    "Action": "Acción",
+    "Shortcuts": "Atajos",
+    "Main Menu": "Menú principal"
+  },
+  "KeymapContextMenuProvider": {
+    "Add keyboard shortcut": "Agregar atajo de teclado",
+    "Remove %1": "Eliminar %1",
+    "Reset to default": "Restablecer a los valores predeterminados"
+  },
+  "NotificationGroupTableModel": {
+    "On": "Activado",
+    "Group": "Grupo",
+    "Popup type": "Tipo de ventana emergente",
+    "Log": "Registro",
+    "None": "Ninguno",
+    "Balloon": "Globo",
+    "Sticky balloon": "Globo persistente"
+  },
+  "SettingsPageGroupTreeModel": {
+    "Group": "Grupo"
+  },
+  "ToolWindowCommands": {
+    "Hide Active Tool Window": "Ocultar la ventana de herramientas activa",
+    "Hide Side Tool Windows": "Ocultar las ventanas de herramientas laterales",
+    "Hide Bottom Tool Windows": "Ocultar las ventanas de herramientas inferiores",
+    "Hide All Windows": "Ocultar todas las ventanas",
+    "Jump to Last Tool Window": "Ir a la última ventana de herramientas",
+    "View Mode": "Modo de vista",
+    "Move To": "Mover a",
+    "Maximize Tool Window": "Maximizar la ventana de herramientas",
+    "Resize": "Cambiar tamaño"
+  },
+  "ToolWindowLabels": {
+    "Dock Pinned": "Acoplada fijada",
+    "Dock Unpinned": "Acoplada sin fijar",
+    "Float": "Flotante",
+    "Window": "Ventana",
+    "Left Top": "Izquierda arriba",
+    "Left Bottom": "Izquierda abajo",
+    "Right Top": "Derecha arriba",
+    "Right Bottom": "Derecha abajo",
+    "Bottom Left": "Abajo a la izquierda",
+    "Bottom Right": "Abajo a la derecha",
+    "Stretch to Left": "Estirar hacia la izquierda",
+    "Stretch to Right": "Estirar hacia la derecha",
+    "Stretch to Top": "Estirar hacia arriba",
+    "Stretch to Bottom": "Estirar hacia abajo"
+  },
+  "ToolWindowLayoutCommands": {
+    "Default": "Predeterminado",
+    "Custom": "Personalizados",
+    "Save Current Layout as New…": "Guardar el diseño actual como nuevo…",
+    "Save Current Layout as New": "Guardar el diseño actual como nuevo",
+    "Rename Layout": "Cambiar nombre del diseño",
+    "Enter a name for the layout.": "Introduzca un nombre para el diseño.",
+    "A layout with this name already exists.": "Ya existe un diseño con este nombre.",
+    "No saved layouts": "No hay diseños guardados",
+    "Rename": "Cambiar nombre",
+    "Delete": "Eliminar"
+  },
+  "AppearancePage": {
+    "Theme:": "Tema:",
+    "Font:": "Fuente:",
+    "Size:": "Tamaño:",
+    "Appearance & Behavior": "Apariencia y comportamiento",
+    "Appearance": "Apariencia",
+    "Tool Windows": "Ventanas de herramientas",
+    "Show tool window bars": "Mostrar las barras de ventanas de herramientas",
+    "Show tool window names": "Mostrar los nombres de las ventanas de herramientas",
+    "Side-by-side layout on the left": "Disposición lado a lado a la izquierda",
+    "Side-by-side layout on the right": "Disposición lado a lado a la derecha",
+    "Widescreen tool window layout": "Disposición panorámica de las ventanas de herramientas",
+    "Remember size for each tool window": "Recordar el tamaño de cada ventana de herramientas",
+    "System": "Sistema"
+  },
+  "DockingToolWindowView": {
+    "Hide": "Ocultar",
+    "Hide (%1)": "Ocultar (%1)"
+  },
+  "LogRecordModel": {
+    "Time": "Hora",
+    "Level": "Nivel",
+    "Logger": "Registrador",
+    "Message": "Mensaje",
+    "Trace": "Traza",
+    "Debug": "Depuración",
+    "Info": "Información",
+    "Warning": "Advertencia",
+    "Error": "Error",
+    "Critical": "Crítico"
+  },
+  "LogToolWindow": {
+    "Log": "Registro"
+  },
+  "LogView": {
+    "&Level:": "&Nivel:",
+    "&Auto-scroll": "Desplazamiento &automático",
+    "Scroll to each new record as it arrives": "Desplazarse a cada registro nuevo cuando llega"
+  },
+  "MainWindow": {
+    "Layouts": "Diseños",
+    "Settings": "Configuración",
+    "Edit application settings": "Editar la configuración de la aplicación",
+    "Quit": "Salir",
+    "Quits the application": "Cierra la aplicación",
+    "About": "Acerca de",
+    "Full Screen": "Pantalla completa",
+    "Toggle full screen mode": "Alternar modo de pantalla completa",
+    "Help Contents": "Contenido de la ayuda",
+    "Open the help contents in the browser": "Abrir el contenido de la ayuda en el navegador",
+    "Context Help": "Ayuda contextual",
+    "Don't ask again": "No preguntar de nuevo",
+    "Confirm exit": "Confirmar salida",
+    "Are you sure you want to exit?": "¿Está seguro de que desea salir?",
+    "Show Log in %1": "Mostrar registro en %1",
+    "Open help for the focused widget in the browser": "Abrir la ayuda del elemento enfocado en el navegador",
+    "Report Bug in aIDE": "Informar de un error en aIDE",
+    "Active Tool Window": "Ventana de herramientas activa",
+    "Tool Windows": "Ventanas de herramientas",
+    "About Tauri": "Acerca de Tauri"
+  },
+  "NotificationsSettingsPage": {
+    "Do Not Disturb": "No molestar",
+    "Bottom right": "Abajo a la derecha",
+    "Bottom left": "Abajo a la izquierda",
+    "Top right": "Arriba a la derecha",
+    "Top left": "Arriba a la izquierda",
+    "Balloon placement:": "Ubicación del globo:",
+    "Notifications": "Notificaciones",
+    "Appearance & Behavior": "Apariencia y comportamiento"
+  },
+  "NotificationsToolWindow": {
+    "Notifications": "Notificaciones"
+  },
+  "ToolWindowBarButtons": {
+    "More Tool Windows": "Más ventanas de herramientas",
+    "No hidden tool windows": "No hay ventanas de herramientas ocultas"
+  },
+  "ToolWindowLayoutNameDialog": {
+    "Layout name:": "Nombre del diseño:"
+  },
+  "ToolWindowOptionsMenu": {
+    "Options": "Opciones",
+    "View Mode": "Modo de vista",
+    "Move To": "Mover a",
+    "Resize": "Cambiar tamaño",
+    "Remove from Sidebar": "Quitar de la barra lateral",
+    "Help": "Ayuda"
+  },
+  "NotificationLogItemDelegate": {
+    "More ▾": "Más ▾",
+    "Settings": "Configuración",
+    "Turn off popups for this group": "Desactivar ventanas emergentes para este grupo"
+  },
+  "NotificationTimestampFormatter": {
+    "Yesterday %1": "Ayer %1"
+  },
+  "QPlatformTheme": {
+    "OK": "Aceptar",
+    "Cancel": "Cancelar",
+    "Yes": "Sí",
+    "No": "No",
+    "Apply": "Aplicar",
+    "Help": "Ayuda",
+    "Close": "Cerrar"
+  },
+  "QKeySequenceEdit": {
+    "Press shortcut": "Pulse el atajo"
+  }
+}

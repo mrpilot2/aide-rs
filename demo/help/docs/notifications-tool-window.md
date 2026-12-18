@@ -1,0 +1,1 @@
+--8<-- "notifications-tool-window.md"

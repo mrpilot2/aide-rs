@@ -1,0 +1,232 @@
+{
+  "AboutAideDialog": {
+    "About aIDE": "关于 aIDE",
+    "Copy": "复制",
+    "built on": "构建于",
+    "What's new": "新特性"
+  },
+  "AddShortcutDialog": {
+    "Add Keyboard Shortcut": "添加键盘快捷键",
+    "Already assigned to:": "已分配给:"
+  },
+  "AideTableView": {
+    "There are no elements in this view": "此视图中没有元素",
+    " due to active filter": "（由于筛选器处于活动状态）"
+  },
+  "AideTreeView": {
+    "There are no elements in this view": "此视图中没有元素"
+  },
+  "Banner": {
+    "Close": "关闭"
+  },
+  "GotItTooltip": {
+    "Got it": "知道了"
+  },
+  "NotificationBalloon": {
+    "Close": "关闭",
+    "More ▾": "更多 ▾"
+  },
+  "NotificationView": {
+    "No notifications yet": "暂无通知",
+    "Notification Settings…": "通知设置…",
+    "Timeline": "时间线",
+    "Clear all": "全部清除"
+  },
+  "QApplication": {
+    "Keymap": "快捷键",
+    "&File": "文件(&F)",
+    "&Help": "帮助(&H)",
+    "&View": "视图(&V)",
+    "&Window": "窗口(&W)"
+  },
+  "SearchFilterWidget": {
+    "Form": "表单",
+    "Search ...": "搜索...",
+    "Regular E&xpression": "正则表达式(&X)",
+    "Close": "关闭",
+    "Esc": "Esc",
+    "Match &Case": "区分大小写(&C)",
+    "Found %1 matches out of %2 elements": "在 %2 个元素中找到 %1 个匹配项"
+  },
+  "SearchLineEdit": {
+    "Show recent searches": "显示最近的搜索"
+  },
+  "SettingsDialog": {
+    "Settings": "设置",
+    "Search settings…": "搜索设置…",
+    "Reset": "重置"
+  },
+  "ThirdPartyLicensesDialog": {
+    "Third-party licenses": "第三方许可"
+  },
+  "KeyMapTreeModel": {
+    "Action": "操作",
+    "Shortcuts": "快捷键",
+    "Main Menu": "主菜单"
+  },
+  "KeymapContextMenuProvider": {
+    "Add keyboard shortcut": "添加键盘快捷键",
+    "Remove %1": "移除 %1",
+    "Reset to default": "恢复默认设置"
+  },
+  "NotificationGroupTableModel": {
+    "On": "开启",
+    "Group": "分组",
+    "Popup type": "弹窗类型",
+    "Log": "日志",
+    "None": "无",
+    "Balloon": "气泡",
+    "Sticky balloon": "常驻气泡"
+  },
+  "SettingsPageGroupTreeModel": {
+    "Group": "分组"
+  },
+  "ToolWindowCommands": {
+    "Hide Active Tool Window": "隐藏活动工具窗口",
+    "Hide Side Tool Windows": "隐藏侧边工具窗口",
+    "Hide Bottom Tool Windows": "隐藏底部工具窗口",
+    "Hide All Windows": "隐藏所有窗口",
+    "Jump to Last Tool Window": "跳转到上一个工具窗口",
+    "View Mode": "视图模式",
+    "Move To": "移动到",
+    "Maximize Tool Window": "最大化工具窗口",
+    "Resize": "调整大小"
+  },
+  "ToolWindowLabels": {
+    "Dock Pinned": "停靠固定",
+    "Dock Unpinned": "停靠取消固定",
+    "Float": "浮动",
+    "Window": "窗口",
+    "Left Top": "左侧顶部",
+    "Left Bottom": "左侧底部",
+    "Right Top": "右侧顶部",
+    "Right Bottom": "右侧底部",
+    "Bottom Left": "底部左侧",
+    "Bottom Right": "底部右侧",
+    "Stretch to Left": "向左拉伸",
+    "Stretch to Right": "向右拉伸",
+    "Stretch to Top": "向上拉伸",
+    "Stretch to Bottom": "向下拉伸"
+  },
+  "ToolWindowLayoutCommands": {
+    "Default": "默认",
+    "Custom": "自定义",
+    "Save Current Layout as New…": "将当前布局另存为新布局…",
+    "Save Current Layout as New": "将当前布局另存为新布局",
+    "Rename Layout": "重命名布局",
+    "Enter a name for the layout.": "请输入布局名称。",
+    "A layout with this name already exists.": "已存在同名布局。",
+    "No saved layouts": "没有已保存的布局",
+    "Rename": "重命名",
+    "Delete": "删除"
+  },
+  "AppearancePage": {
+    "Theme:": "主题:",
+    "Font:": "字体:",
+    "Size:": "大小:",
+    "Appearance & Behavior": "外观和行为",
+    "Appearance": "外观",
+    "Tool Windows": "工具窗口",
+    "Show tool window bars": "显示工具窗口栏",
+    "Show tool window names": "显示工具窗口名称",
+    "Side-by-side layout on the left": "左侧并排布局",
+    "Side-by-side layout on the right": "右侧并排布局",
+    "Widescreen tool window layout": "宽屏工具窗口布局",
+    "Remember size for each tool window": "记住每个工具窗口的大小",
+    "System": "系统"
+  },
+  "DockingToolWindowView": {
+    "Hide": "隐藏",
+    "Hide (%1)": "隐藏 (%1)"
+  },
+  "LogRecordModel": {
+    "Time": "时间",
+    "Level": "级别",
+    "Logger": "记录器",
+    "Message": "消息",
+    "Trace": "跟踪",
+    "Debug": "调试",
+    "Info": "信息",
+    "Warning": "警告",
+    "Error": "错误",
+    "Critical": "严重"
+  },
+  "LogToolWindow": {
+    "Log": "日志"
+  },
+  "LogView": {
+    "&Level:": "级别(&L):",
+    "&Auto-scroll": "自动滚动(&A)",
+    "Scroll to each new record as it arrives": "新记录到达时滚动到该记录"
+  },
+  "MainWindow": {
+    "Layouts": "布局",
+    "Settings": "设置",
+    "Edit application settings": "编辑应用程序设置",
+    "Quit": "退出",
+    "Quits the application": "退出应用程序",
+    "About": "关于",
+    "Full Screen": "全屏",
+    "Toggle full screen mode": "切换全屏模式",
+    "Help Contents": "帮助内容",
+    "Open the help contents in the browser": "在浏览器中打开帮助内容",
+    "Context Help": "上下文帮助",
+    "Don't ask again": "不再询问",
+    "Confirm exit": "确认退出",
+    "Are you sure you want to exit?": "您确定要退出吗?",
+    "Show Log in %1": "在 %1 中显示日志",
+    "Open help for the focused widget in the browser": "在浏览器中打开当前焦点控件的帮助",
+    "Report Bug in aIDE": "在 aIDE 中报告错误",
+    "Active Tool Window": "活动工具窗口",
+    "Tool Windows": "工具窗口",
+    "About Tauri": "关于 Tauri"
+  },
+  "NotificationsSettingsPage": {
+    "Do Not Disturb": "勿扰模式",
+    "Bottom right": "右下",
+    "Bottom left": "左下",
+    "Top right": "右上",
+    "Top left": "左上",
+    "Balloon placement:": "气泡位置：",
+    "Notifications": "通知",
+    "Appearance & Behavior": "外观和行为"
+  },
+  "NotificationsToolWindow": {
+    "Notifications": "通知"
+  },
+  "ToolWindowBarButtons": {
+    "More Tool Windows": "更多工具窗口",
+    "No hidden tool windows": "没有隐藏的工具窗口"
+  },
+  "ToolWindowLayoutNameDialog": {
+    "Layout name:": "布局名称："
+  },
+  "ToolWindowOptionsMenu": {
+    "Options": "选项",
+    "View Mode": "视图模式",
+    "Move To": "移动到",
+    "Resize": "调整大小",
+    "Remove from Sidebar": "从侧边栏移除",
+    "Help": "帮助"
+  },
+  "NotificationLogItemDelegate": {
+    "More ▾": "更多 ▾",
+    "Settings": "设置",
+    "Turn off popups for this group": "关闭此分组的弹窗"
+  },
+  "NotificationTimestampFormatter": {
+    "Yesterday %1": "昨天 %1"
+  },
+  "QPlatformTheme": {
+    "OK": "确定",
+    "Cancel": "取消",
+    "Yes": "是",
+    "No": "否",
+    "Apply": "应用",
+    "Help": "帮助",
+    "Close": "关闭"
+  },
+  "QKeySequenceEdit": {
+    "Press shortcut": "按下快捷键"
+  }
+}

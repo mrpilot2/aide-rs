@@ -1,0 +1,30 @@
+[package]
+name = "tauri-plugin-aide"
+description = "The native side of the aIDE application framework"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+links = "tauri-plugin-aide"
+
+[dependencies]
+aide-core.workspace = true
+chrono.workspace = true
+log.workspace = true
+serde_json.workspace = true
+sys-locale = "0.3"
+sysinfo = { version = "0.37", default-features = false, features = ["system"] }
+tauri = { version = "2", default-features = false, features = ["wry"] }
+tauri-plugin-opener = "2"
+thiserror.workspace = true
+
+[build-dependencies]
+chrono.workspace = true
+tauri-plugin = { version = "2", features = ["build"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true
